@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/Venkatesh2006-art/Report-Generater",
+  "homepage": "https://venkatesh2006-art.github.io/Report-Generater/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
